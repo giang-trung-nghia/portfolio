@@ -1,0 +1,11 @@
+{
+  "overview": true,
+  "evidenceHeadings": true,
+  "evidenceDescriptions": true,
+  "captions": true,
+  "metrics": true,
+  "description": true,
+  "oneMain": true,
+  "oneHero": true,
+  "videos": true
+}

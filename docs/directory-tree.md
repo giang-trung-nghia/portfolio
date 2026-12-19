@@ -1,6 +1,6 @@
 # Final directory tree
 
-Vietnamese content is authored directly in HTML. No translation runtime or dictionary files are used.
+Vietnamese content is authored directly in HTML; About is part of index.html#about.
 
 ```text
 Portfolio_V11/
@@ -124,6 +124,7 @@ Portfolio_V11/
 │   │   ├── content-marketing.css
 │   │   ├── hoang-mon.css
 │   │   ├── performance.css
+│   │   ├── thia-va-ngao.css
 │   │   └── tuyensinh247.css
 │   └── portfolio.css
 ├── docs/
@@ -135,8 +136,12 @@ Portfolio_V11/
 │   │   │   ├── campaign-768.png
 │   │   │   ├── clever-1440.png
 │   │   │   ├── clever-390.png
+│   │   │   ├── home-about-1440.png
+│   │   │   ├── home-about-390.png
 │   │   │   ├── index-1440.png
-│   │   │   └── index-390.png
+│   │   │   ├── index-390.png
+│   │   │   ├── thia-va-ngao-1440.png
+│   │   │   └── thia-va-ngao-390.png
 │   │   ├── baseline/
 │   │   │   ├── campaign-1440.png
 │   │   │   ├── clever-1440.png
@@ -154,8 +159,11 @@ Portfolio_V11/
 │   │   ├── embedded-media-inventory.csv
 │   │   ├── extracted-media.csv
 │   │   ├── hoang-mobile-overflow.json
+│   │   ├── inline-about-checks.json
 │   │   ├── refactor-interactions.json
 │   │   ├── refactor-pages.json
+│   │   ├── thia-va-ngao-content.json
+│   │   ├── thia-va-ngao-layout.json
 │   │   ├── tool-icon-sources.csv
 │   │   └── vietnamese-only-checks.json
 │   ├── directory-tree.md
@@ -166,7 +174,8 @@ Portfolio_V11/
 │   ├── pages/
 │   │   ├── campaign-marketing.js
 │   │   ├── clever-group.js
-│   │   └── hoang-mon.js
+│   │   ├── hoang-mon.js
+│   │   └── home-about.js
 │   ├── gallery.js
 │   ├── legacy-links.js
 │   ├── navigation.js

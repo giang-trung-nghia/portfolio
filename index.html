@@ -6,10 +6,12 @@
     <title>Đàm Phương Thảo — Hồ sơ năng lực Marketing</title>
     <link rel="icon" href="data:," />
     <link rel="stylesheet" href="css/portfolio.css" />
+    <link rel="stylesheet" href="css/pages/about.css" />
     <script src="js/preferences.js"></script>
     <script defer src="js/theme.js"></script>
     <script defer src="js/navigation.js"></script>
     <script defer src="js/legacy-links.js"></script>
+    <script defer src="js/pages/home-about.js"></script>
   </head>
   <body data-page="index">
     <header>
@@ -17,7 +19,7 @@
         <div class="navlinks">
           <a href="index.html">Trang chủ</a
           ><a href="index.html#work">Dự án</a
-          ><a href="about.html">Giới thiệu</a
+          ><a href="index.html#about">Giới thiệu</a
           ><a href="index.html#contact"
             >Liên hệ</a
           >
@@ -39,7 +41,7 @@
       <section class="hero signature v6hero">
         <div class="hero-type">
           <h1>ĐÀM PHƯƠNG THẢO</h1>
-          <div class="jobtitle">CHUYÊN VIÊN MARKETING</div>
+          <div class="jobtitle">MARKETING EXECUTIVE</div>
         </div>
         <div class="hero-portrait">
           <img src="assets/images/common/portrait.webp" alt="Đàm Phương Thảo" />
@@ -74,7 +76,7 @@
       <section class="section" id="work">
         <div class="sectionhead">
           <div>
-            <h2>Dự án <em>tiêu biểu.</em></h2>
+            <h2>Dự án <em>tiêu biểu</em></h2>
           </div>
         </div>
         <div class="company-cards projects">
@@ -195,18 +197,154 @@
           >
         </div>
       </section>
-      <section class="section home-about">
-        <div>
-          <h2>Về tôi</h2>
-          <p>
-            Tốt nghiệp Quản trị kinh doanh tại Đại học Thương mại. Định hướng
-            Digital Marketing, Performance và ứng dụng dữ liệu để cải thiện hiệu
-            quả công việc.
-          </p>
+      <section class="section home-about" id="about" aria-labelledby="about-heading">
+        <div class="about-section-head">
+          <h2 id="about-heading">
+            Về tôi
+          </h2>
         </div>
-        <a class="btn" href="about.html"
-          >Xem giới thiệu ↗</a
-        >
+        <div class="about-layout">
+          <aside class="about-experience" aria-labelledby="experience-heading">
+            <h3 id="experience-heading">Kinh nghiệm</h3>
+            <div class="about-timeline" data-experience-timeline>
+              <span class="about-timeline-rail" aria-hidden="true"></span>
+              <ol class="about-events">
+                <li class="about-event">
+                  <p class="about-event-date">06/2026 – 11/2026</p>
+                  <h4>Tuyensinh247</h4>
+                  <p>Thực tập sinh Marketing số</p>
+                </li>
+                <li class="about-event">
+                  <p class="about-event-date">10/2025 – 02/2026</p>
+                  <h4>Clever Group</h4>
+                  <p>Sản xuất nội dung · Viết kịch bản</p>
+                </li>
+                <li class="about-event">
+                  <h4>Hoàng Môn</h4>
+                  <p>Sáng tạo nội dung tự do</p>
+                </li>
+                <li class="about-event">
+                  <h4>Thỉa và Ngáo</h4>
+                  <p>Sáng tạo nội dung TikTok &amp; UGC</p>
+                </li>
+                <li class="about-event">
+                  <p class="about-event-date">08/2023 – 06/2024</p>
+                  <h4>CLB Sinh viên tuyên truyền</h4>
+                  <p>Phó ban truyền thông</p>
+                </li>
+              </ol>
+            </div>
+          </aside>
+          <div class="about-details">
+            <div class="about-introduction">
+              <div>
+                <h3>Đàm Phương Thảo</h3>
+                <p class="about-role">Marketing Executive</p>
+              </div>
+              <p class="about-summary">Tốt nghiệp Quản trị kinh doanh tại Đại học Thương mại. Định hướng Digital Marketing, Performance và ứng dụng dữ liệu để cải thiện hiệu quả công việc.</p>
+              <a class="btn primary" href="assets/documents/Dam_Phuong_Thao_Digital_Marketing_Executive.pdf" target="_blank" rel="noopener">CV ↗</a>
+            </div>
+            <section class="about-education" aria-labelledby="education-heading">
+              <h3 id="education-heading">Học vấn</h3>
+              <p>Tốt nghiệp Quản trị kinh doanh tại Đại học Thương mại (2022–2026)</p>
+              <p>GPA 3,2/4,0 - Loại Giỏi</p>
+              <p>Giải Khuyến khích nghiên cứu khoa học sinh viên</p>
+            </section>
+            <section class="about-skills" id="about-skills" aria-labelledby="skills-heading">
+              <h3 id="skills-heading">Kỹ năng &amp; công cụ</h3>
+              <div class="skill-grid">
+                <article>
+                  <h3>Marketing</h3>
+                  <ul class="skill-icons" aria-label="Kỹ năng và công cụ">
+                    <li class="skill-icon">
+                      <span class="skill-icon-mark" aria-hidden="true">
+                        <img src="assets/images/common/tools/meta.svg" alt="" width="36" height="36" loading="lazy" aria-hidden="true" />
+                      </span>
+                      <span class="skill-label">Meta Ads Manager</span>
+                    </li>
+                    <li class="skill-icon">
+                      <span class="skill-icon-mark" aria-hidden="true">
+                        <img src="assets/images/common/tools/meta.svg" alt="" width="36" height="36" loading="lazy" aria-hidden="true" />
+                      </span>
+                      <span class="skill-label">Meta Business Suite</span>
+                    </li>
+                    <li class="skill-icon">
+                      <span class="skill-icon-mark" aria-hidden="true">
+                        <img src="assets/images/common/tools/planning.svg" alt="" width="36" height="36" loading="lazy" aria-hidden="true" />
+                      </span>
+                      <span class="skill-label">Lập kế hoạch chiến dịch</span>
+                    </li>
+                    <li class="skill-icon">
+                      <span class="skill-icon-mark" aria-hidden="true">
+                        <img src="assets/images/common/tools/research.svg" alt="" width="36" height="36" loading="lazy" aria-hidden="true" />
+                      </span>
+                      <span class="skill-label">Nghiên cứu khách hàng</span>
+                    </li>
+                  </ul>
+                  <div class="about-skill-links">
+                    <a href="pages/tuyensinh247/performance-marketing.html">Marketing hiệu suất ↗</a>
+                    ·
+                    <a href="pages/tuyensinh247/content-marketing.html">Nội dung ↗</a>
+                  </div>
+                </article>
+                <article>
+                  <h3>Dữ liệu &amp; Công nghệ</h3>
+                  <ul class="skill-icons" aria-label="Kỹ năng và công cụ">
+                    <li class="skill-icon">
+                      <span class="skill-icon-mark" aria-hidden="true">
+                        <img src="assets/images/common/tools/googlesheets.svg" alt="" width="36" height="36" loading="lazy" aria-hidden="true" />
+                      </span>
+                      <span class="skill-label">Google Sheets</span>
+                    </li>
+                    <li class="skill-icon">
+                      <span class="skill-icon-mark" aria-hidden="true">
+                        <img src="assets/images/common/tools/googleappsscript.svg" alt="" width="36" height="36" loading="lazy" aria-hidden="true" />
+                      </span>
+                      <span class="skill-label">Google Apps Script</span>
+                    </li>
+                    <li class="skill-icon">
+                      <span class="skill-icon-mark" aria-hidden="true">
+                        <img src="assets/images/common/tools/googlegemini.svg" alt="" width="36" height="36" loading="lazy" aria-hidden="true" />
+                      </span>
+                      <span class="skill-label">Gemini API</span>
+                    </li>
+                    <li class="skill-icon">
+                      <span class="skill-icon-mark" aria-hidden="true">
+                        <img src="assets/images/common/tools/n8n.svg" alt="" width="36" height="36" loading="lazy" aria-hidden="true" />
+                      </span>
+                      <span class="skill-label">n8n</span>
+                    </li>
+                  </ul>
+                  <div class="about-skill-links">
+                    <a href="pages/tuyensinh247/marketing-automation.html">Tự động hóa ↗</a>
+                  </div>
+                </article>
+                <article>
+                  <h3>Sáng tạo</h3>
+                  <ul class="skill-icons" aria-label="Kỹ năng và công cụ">
+                    <li class="skill-icon">
+                      <span class="skill-icon-mark" aria-hidden="true">
+                        <img src="assets/images/common/tools/canva.svg" alt="" width="36" height="36" loading="lazy" aria-hidden="true" />
+                      </span>
+                      <span class="skill-label">Canva</span>
+                    </li>
+                    <li class="skill-icon">
+                      <span class="skill-icon-mark" aria-hidden="true">
+                        <img src="assets/images/common/tools/capcut.svg" alt="" width="36" height="36" loading="lazy" aria-hidden="true" />
+                      </span>
+                      <span class="skill-label">CapCut</span>
+                    </li>
+                  </ul>
+                  <div class="about-skill-links">
+                    <a href="pages/clever-group/index.html">Kịch bản ↗</a>
+                    ·
+                    <a href="pages/tuyensinh247/content-marketing.html">Nội dung ↗</a>
+                  </div>
+                </article>
+              </div>
+            </section>
+          </div>
+        </div>
       </section>
     </main>
     <footer id="contact">
@@ -220,6 +358,7 @@
         <div class="actions">
           <a class="btn" href="mailto:damphuongthao147@gmail.com">Email ↗</a
           ><a class="btn" href="tel:+84376920071">0376920071 ↗</a>
+          <a class="btn" href="https://www.facebook.com/tndepzai" target="_blank" rel="noopener">Facebook ↗</a>
         </div>
       </div>
     </footer>

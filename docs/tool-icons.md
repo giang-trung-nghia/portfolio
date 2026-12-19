@@ -1,6 +1,6 @@
 # Skills & tools icons
 
-The About page uses local SVG files in `assets/images/common/tools/`. Names are always visible below each logo/icon and available to screen readers. Existing case-study links are retained.
+The inline About section in `index.html#about` uses local SVG files in `assets/images/common/tools/`. Names are always visible below each logo/icon and available to screen readers. Existing case-study links are retained.
 
 - Meta, Google Sheets, Google Apps Script, Google Gemini and Canva: [Simple Icons v13.0.0](https://github.com/simple-icons/simple-icons/tree/13.0.0/icons), CC0. The downloaded shapes use brand-colored SVG fills.
 - CapCut: [SVG Repo](https://www.svgrepo.com/svg/515420/capcut), listed as CC0.

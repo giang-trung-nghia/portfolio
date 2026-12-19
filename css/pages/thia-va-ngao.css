@@ -1,0 +1,282 @@
+/* Thỉa và Ngáo: lead with real channel imagery; content remains in HTML. */
+body[data-page="tiktok"] .tng-page {
+  --tng-accent: #bb4f40;
+  --tng-photo-paper: #fffaf5;
+  --tng-photo-ink: #3f3934;
+}
+.tng-page .tng-back {
+  display: inline-block;
+  margin: 20px 0 0;
+  font-size: 13px;
+}
+.tng-page .tng-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  min-height: 640px;
+  padding: 38px 0 60px;
+}
+.tng-page .tng-role {
+  max-width: 330px;
+  margin: 0 0 22px;
+  font-size: 15px;
+  line-height: 1.5;
+  letter-spacing: .09em;
+  font-weight: 650;
+  color: var(--muted);
+}
+.tng-page .tng-hero h1 {
+  margin: 0;
+  font-size: clamp(78px, 8.5vw, 124px);
+  line-height: .97;
+  letter-spacing: -.075em;
+}
+.tng-page .tng-hero h1 > span {
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
+  margin-top: 3px;
+}
+.tng-page .tng-hero h1 small {
+  font-size: .32em;
+  font-weight: 500;
+  letter-spacing: -.05em;
+  color: var(--muted);
+}
+.tng-page .tng-hero h1 em {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 500;
+  letter-spacing: -.065em;
+  color: var(--tng-accent);
+}
+.tng-page .tng-intro {
+  max-width: 370px;
+  margin: 26px 0 0;
+  font-size: 16px;
+  line-height: 1.8;
+}
+.tng-page .tng-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px 24px;
+  margin: 28px 0 0;
+}
+.tng-page .tng-channel {
+  color: #fff;
+  border-color: #ffffff40;
+  background: linear-gradient(135deg, #bb4f40, #9c3d36);
+  box-shadow: inset 0 1px 0 #ffffff38, 0 7px 18px #9c3d3626;
+  font-size: 13px;
+  text-shadow: none;
+}
+.tng-page .tng-work-link {
+  display: inline-flex;
+  gap: 12px;
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+  padding: 6px 0;
+  font-size: 13px;
+  font-weight: 650;
+}
+.tng-page .tng-topics {
+  margin: 26px 0 0;
+  font-size: 11px;
+  letter-spacing: .035em;
+}
+/* Display two windows into the original screenshot; open either for full evidence. */
+.tng-page .tng-stage {
+  position: relative;
+  isolation: isolate;
+  min-height: 490px;
+}
+.tng-page .tng-stage::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 8% -1% 0;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, #ed806c29 0%, #efd4ad28 46%, transparent 72%);
+}
+.tng-page .tng-snapshot {
+  position: absolute;
+  display: block;
+  width: 44%;
+  max-width: 250px;
+  padding: 7px 7px 0;
+  border: 1px solid #ffffffb3;
+  border-radius: 17px;
+  background: var(--tng-photo-paper);
+  color: var(--tng-photo-ink);
+  box-shadow: 0 28px 44px -16px #2634484a, 0 3px 8px #26344812;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.tng-page .tng-snapshot-couple {
+  z-index: 2;
+  left: 3%;
+  top: 6%;
+  transform: rotate(-8deg);
+}
+.tng-page .tng-snapshot-concert {
+  z-index: 1;
+  right: 4%;
+  top: 19%;
+  transform: rotate(9deg);
+}
+.tng-page .tng-snapshot-window {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 230 / 306;
+  border-radius: 10px;
+  background: #27232c;
+}
+.tng-page .tng-snapshot-window img {
+  position: absolute;
+  width: 676.52174%;
+  height: auto;
+  max-width: none;
+  top: -121.24183%;
+  left: -17.3913%;
+}
+.tng-page .tng-snapshot-concert img { left: -125.65217%; }
+.tng-page .tng-snapshot-edge {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 4px;
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: -.01em;
+}
+.tng-page .tng-snapshot-edge > span {
+  font-size: 18px;
+  font-weight: 400;
+}
+.tng-page .tng-snapshot:hover,
+.tng-page .tng-snapshot:focus-visible {
+  z-index: 3;
+  transform: translateY(-6px) rotate(0deg);
+  box-shadow: 0 32px 48px -14px #26344859;
+}
+.tng-page .tng-overview,
+.tng-page .tng-evidence {
+  padding: 42px 0;
+  border-top: 1px solid var(--line);
+}
+.tng-page .sectionhead { margin-bottom: 26px; }
+.tng-page .sectionhead h2 {
+  font-size: clamp(28px, 3.2vw, 44px);
+  letter-spacing: -.045em;
+}
+.tng-page .overview-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 32px;
+}
+.tng-page .overview-grid > article {
+  padding: 0;
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+.tng-page .overview-grid h3 { font-size: 17px; margin-bottom: 12px; }
+.tng-page .overview-grid > article:last-child {
+  grid-column: 1 / -1;
+  margin-top: 10px;
+}
+.tng-page .metrics {
+  margin-top: 18px;
+  border-radius: 20px;
+  box-shadow: none;
+}
+.tng-page .metric { padding: 24px; }
+.tng-page .metric strong { font-size: clamp(30px, 4vw, 48px); }
+.tng-page .metric span { max-width: 230px; margin: 8px auto 0; line-height: 1.6; }
+.tng-page .insight-inline {
+  margin: 22px 0 0;
+  max-width: 950px;
+  font-size: 14px;
+  line-height: 1.8;
+}
+.tng-page .tng-evidence > .work {
+  padding: 28px;
+  margin-top: 22px;
+  border-radius: 22px;
+  background: color-mix(in srgb, var(--white) 70%, transparent);
+}
+.tng-page .tng-evidence > .work > h3 { font-size: 22px; margin-bottom: 12px; }
+.tng-page .tng-evidence > .work > p { max-width: 800px; }
+.tng-page .gallery { display: block; margin-top: 24px; }
+.tng-page .gallery .image-expand { display: block; width: 100%; }
+.tng-page .gallery img { width: 100%; }
+.tng-page .videos {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+.tng-page .video-card {
+  margin: 0;
+  padding: 14px;
+  background: var(--white);
+  box-shadow: none;
+}
+.tng-page .video-card video {
+  width: 100%;
+  max-height: 580px;
+  aspect-ratio: 9 / 16;
+  object-fit: contain;
+  background: #171b23;
+}
+.tng-page .video-card figcaption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 15px 0 0;
+  font-size: 13px;
+}
+html[data-theme="dark"] body[data-page="tiktok"] .tng-page { --tng-accent: #f5a28b; }
+html[data-theme="dark"] body[data-page="tiktok"] .tng-channel { color: #fff; }
+@media (max-width: 1000px) {
+  .tng-page .tng-hero { gap: 24px; min-height: 560px; }
+  .tng-page .tng-hero h1 { font-size: clamp(72px, 9.5vw, 100px); }
+  .tng-page .tng-stage { min-height: 420px; }
+}
+@media (max-width: 760px) {
+  .tng-page .tng-back { margin-top: 12px; }
+  .tng-page .tng-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    padding: 30px 0 32px;
+    min-height: 0;
+  }
+  .tng-page .tng-role { margin-bottom: 14px; font-size: 13px; }
+  .tng-page .tng-hero h1 { font-size: clamp(68px, 13vw, 96px); }
+  .tng-page .tng-hero h1 > span { display: inline-flex; gap: 10px; }
+  .tng-page .tng-intro { max-width: 440px; margin-top: 18px; font-size: 14px; }
+  .tng-page .tng-hero-actions { margin-top: 20px; gap: 16px; }
+  .tng-page .tng-topics { margin-top: 18px; font-size: 10px; }
+  .tng-page .tng-stage { width: min(100%, 480px); min-height: 410px; margin: 0 auto; }
+  .tng-page .tng-snapshot { width: 44%; }
+  .tng-page .tng-snapshot-couple { left: 6%; top: 3%; }
+  .tng-page .tng-snapshot-concert { right: 6%; top: 16%; }
+  .tng-page .overview-grid { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .tng-page .metric { padding: 20px 10px; }
+  .tng-page .metric span { font-size: 11px; }
+  .tng-page .tng-evidence > .work { padding: 18px; }
+  .tng-page .videos { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+}
+@media (max-width: 440px) {
+  .tng-page .tng-hero h1 { font-size: 68px; }
+  .tng-page .tng-hero h1 > span { display: flex; }
+  .tng-page .tng-stage { min-height: 330px; }
+  .tng-page .tng-snapshot-edge { font-size: 10px; padding: 9px 2px; }
+  .tng-page .tng-channel { padding: 11px 16px; }
+  .tng-page .tng-work-link { font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tng-page .tng-snapshot { transition: none; }
+}

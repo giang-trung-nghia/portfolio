@@ -7,8 +7,8 @@ The approved Portfolio V11 content and visual design remain the source of truth.
 ## Pages and structure
 
 ```text
-index.html                              Homepage; Projects and Contact anchors
-about.html                              Existing About page
+index.html                              Homepage; Projects, About and Contact anchors
+about.html                              Legacy redirect to index.html#about
 hoang-mon.html                          Compatibility entry for the old URL
 pages/
   tuyensinh247/
@@ -30,7 +30,7 @@ js/
   legacy-links.js                       Homepage compatibility for old hash URLs
   gallery.js
   video.js
-  pages/                                Company and case interactions
+  pages/                                Homepage, company and case interactions
 assets/
   images/{common,tuyensinh247,clever-group,hoang-mon,thia-va-ngao}/
   videos/{tuyensinh247,clever-group,hoang-mon,thia-va-ngao}/
@@ -74,6 +74,12 @@ Edit the canonical page's HTML. Complete page content is present in the document
 Vietnamese content, captions, accessible labels and document titles are edited directly in the HTML. Brand/tool names remain intact.
 
 Do not activate old illustrative demo helpers, add unfinished project content or invent case studies. The current Automation presentation is illustrative; it does not connect to business systems. Keep the existing Thỉa và Ngáo scope and development status.
+
+## About content on the homepage
+
+The full About content is part of `index.html#about`. Edit its experience timeline, education, tool labels/logos, CV and project links directly in `index.html`. The desktop layout uses a 30/70 split; narrow screens stack the columns. Styling is scoped in `css/pages/about.css`, loaded by the homepage.
+
+`js/pages/home-about.js` plays the timeline light once on first entry using IntersectionObserver and respects reduced-motion preferences. Content remains visible without JavaScript. All portfolio headers link directly to `index.html#about` with the appropriate relative path; `about.html` is only a legacy redirect. Keep Contact in the existing footer, including the preserved Facebook destination.
 
 ## Vietnamese content and theme preferences
 

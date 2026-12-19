@@ -1,0 +1,229 @@
+{
+  "states": [
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "dark": false,
+      "experience": {
+        "x": 60,
+        "y": 181.78125,
+        "width": 379.1875,
+        "height": 488.453125,
+        "top": 181.78125,
+        "right": 439.1875,
+        "bottom": 670.234375,
+        "left": 60
+      },
+      "details": {
+        "x": 495.1875,
+        "y": 181.78125,
+        "width": 884.8125,
+        "height": 808.484375,
+        "top": 181.78125,
+        "right": 1380,
+        "bottom": 990.265625,
+        "left": 495.1875
+      },
+      "tools": 10
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "dark": true,
+      "experience": {
+        "x": 60,
+        "y": 1349.78125,
+        "width": 379.1875,
+        "height": 488.453125,
+        "top": 1349.78125,
+        "right": 439.1875,
+        "bottom": 1838.234375,
+        "left": 60
+      },
+      "details": {
+        "x": 495.1875,
+        "y": 1349.78125,
+        "width": 884.8125,
+        "height": 808.484375,
+        "top": 1349.78125,
+        "right": 1380,
+        "bottom": 2158.265625,
+        "left": 495.1875
+      },
+      "tools": 10
+    },
+    {
+      "width": 1280,
+      "scroll": 1280,
+      "dark": false,
+      "experience": {
+        "x": 52,
+        "y": 176.203125,
+        "width": 337.4375,
+        "height": 488.453125,
+        "top": 176.203125,
+        "right": 389.4375,
+        "bottom": 664.65625,
+        "left": 52
+      },
+      "details": {
+        "x": 440.625,
+        "y": 176.203125,
+        "width": 787.359375,
+        "height": 808.484375,
+        "top": 176.203125,
+        "right": 1227.984375,
+        "bottom": 984.6875,
+        "left": 440.625
+      },
+      "tools": 10
+    },
+    {
+      "width": 1280,
+      "scroll": 1280,
+      "dark": true,
+      "experience": {
+        "x": 52,
+        "y": 1308.203125,
+        "width": 337.4375,
+        "height": 488.453125,
+        "top": 1308.203125,
+        "right": 389.4375,
+        "bottom": 1796.65625,
+        "left": 52
+      },
+      "details": {
+        "x": 440.625,
+        "y": 1308.203125,
+        "width": 787.359375,
+        "height": 808.484375,
+        "top": 1308.203125,
+        "right": 1227.984375,
+        "bottom": 2116.6875,
+        "left": 440.625
+      },
+      "tools": 10
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "dark": false,
+      "experience": {
+        "x": 24,
+        "y": 155.875,
+        "width": 207.59375,
+        "height": 552.984375,
+        "top": 155.875,
+        "right": 231.59375,
+        "bottom": 708.859375,
+        "left": 24
+      },
+      "details": {
+        "x": 259.59375,
+        "y": 155.875,
+        "width": 484.390625,
+        "height": 1051.046875,
+        "top": 155.875,
+        "right": 743.984375,
+        "bottom": 1206.921875,
+        "left": 259.59375
+      },
+      "tools": 10
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "dark": true,
+      "experience": {
+        "x": 24,
+        "y": 1718.875,
+        "width": 207.59375,
+        "height": 552.984375,
+        "top": 1718.875,
+        "right": 231.59375,
+        "bottom": 2271.859375,
+        "left": 24
+      },
+      "details": {
+        "x": 259.59375,
+        "y": 1718.875,
+        "width": 484.390625,
+        "height": 1051.046875,
+        "top": 1718.875,
+        "right": 743.984375,
+        "bottom": 2769.921875,
+        "left": 259.59375
+      },
+      "tools": 10
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "dark": false,
+      "experience": {
+        "x": 16,
+        "y": 127.3125,
+        "width": 358,
+        "height": 470.453125,
+        "top": 127.3125,
+        "right": 374,
+        "bottom": 597.765625,
+        "left": 16
+      },
+      "details": {
+        "x": 16,
+        "y": 631.765625,
+        "width": 358,
+        "height": 1091.90625,
+        "top": 631.765625,
+        "right": 374,
+        "bottom": 1723.671875,
+        "left": 16
+      },
+      "tools": 10
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "dark": true,
+      "experience": {
+        "x": 16,
+        "y": 1365.3125,
+        "width": 358,
+        "height": 470.453125,
+        "top": 1365.3125,
+        "right": 374,
+        "bottom": 1835.765625,
+        "left": 16
+      },
+      "details": {
+        "x": 16,
+        "y": 1869.765625,
+        "width": 358,
+        "height": 1091.90625,
+        "top": 1869.765625,
+        "right": 374,
+        "bottom": 2961.671875,
+        "left": 16
+      },
+      "tools": 10
+    }
+  ],
+  "checks": [
+    "timeline activates on first entry, one animation iteration",
+    "timeline completes, remains revealed without reset",
+    "old About URL redirects; native #about has no redirect loop",
+    "nested-page navigation returns to inline About",
+    "reduced-motion keeps content visible without light animation",
+    "local static content works without JS"
+  ],
+  "errors": [],
+  "content": {
+    "timeline": true,
+    "tools": true,
+    "education": true,
+    "role": true,
+    "contacts": true,
+    "cv": true
+  }
+}

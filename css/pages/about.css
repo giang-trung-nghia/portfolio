@@ -1,5 +1,5 @@
 /* About: local logo assets with always-visible names underneath. */
-body[data-page="about"] .skill-icons {
+#about .skill-icons {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   align-items: start;
@@ -8,14 +8,14 @@ body[data-page="about"] .skill-icons {
   margin: 18px 0 22px;
   padding: 0;
 }
-body[data-page="about"] .skill-icon {
+#about .skill-icon {
   display: grid;
   justify-items: center;
   align-content: start;
   gap: 8px;
   min-width: 0;
 }
-body[data-page="about"] .skill-icon-mark {
+#about .skill-icon-mark {
   display: grid;
   place-items: center;
   width: 58px;
@@ -25,13 +25,13 @@ body[data-page="about"] .skill-icon-mark {
   background: #ffffffeb;
   box-shadow: inset 0 1px 2px #fff, 0 4px 12px #7284a218;
 }
-body[data-page="about"] .skill-icon img {
+#about .skill-icon img {
   display: block;
   width: 36px;
   height: 36px;
   object-fit: contain;
 }
-body[data-page="about"] .skill-label {
+#about .skill-label {
   max-width: 100%;
   color: var(--muted);
   font-size: 11px;
@@ -39,4 +39,154 @@ body[data-page="about"] .skill-label {
   line-height: 1.4;
   text-align: center;
   overflow-wrap: break-word;
+}
+
+/* Inline About: a 30/70 experience-and-profile layout on the homepage. */
+#about.home-about {
+  display: block;
+  padding: 56px 0 64px;
+  scroll-margin-top: 24px;
+}
+#about .about-section-head { margin-bottom: 34px; }
+#about .about-section-head h2 {
+  font-size: clamp(38px, 4.6vw, 64px);
+  letter-spacing: -.055em;
+}
+#about .about-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 7fr);
+  gap: clamp(28px, 4vw, 56px);
+  align-items: start;
+}
+#about .about-experience { position: sticky; top: 28px; min-width: 0; }
+#about .about-experience > h3,
+#about .about-education > h3,
+#about .about-skills > h3 { font-size: 20px; margin: 0 0 24px; }
+#about .about-timeline { position: relative; }
+#about .about-timeline-rail {
+  position: absolute;
+  left: 0;
+  top: 8px;
+  bottom: 26px;
+  width: 14px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+#about .about-timeline-rail::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 6px;
+  width: 2px;
+  background: var(--line);
+}
+#about .about-timeline-rail::after {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 6px;
+  width: 2px;
+  opacity: 0;
+  background: linear-gradient(180deg, transparent 24%, #86a8e34d 38%, #a9c9ff 46%, #fff 50%, #ed806c 53%, #ed806c40 63%, transparent 76%);
+  filter: drop-shadow(0 0 3px #a9c9ff);
+  transform: translateY(-100%);
+}
+#about .about-events { list-style: none; padding: 0; margin: 0; }
+#about .about-event {
+  position: relative;
+  padding: 0 0 28px 32px;
+  min-width: 0;
+}
+#about .about-event:last-child { padding-bottom: 0; }
+#about .about-event::before {
+  content: '';
+  position: absolute;
+  top: 4px;
+  left: 1px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid var(--paper);
+  background: #8498b1;
+  box-shadow: 0 0 0 1px var(--line);
+}
+#about .about-event h4 { margin: 4px 0 6px; font-size: 17px; line-height: 1.35; letter-spacing: -.02em; }
+#about .about-event p { margin: 0; font-size: 13px; line-height: 1.6; }
+#about .about-event .about-event-date { margin: 0 0 6px; font-size: 11px; letter-spacing: .04em; }
+#about .about-details { min-width: 0; }
+#about .about-introduction {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 18px 24px;
+  align-items: center;
+  padding-bottom: 28px;
+}
+#about .about-introduction h3 { font-size: clamp(24px, 3vw, 36px); letter-spacing: -.045em; }
+#about .about-introduction .about-role { margin: 8px 0 0; font-size: 14px; }
+#about .about-introduction .about-summary {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  max-width: 100%;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.8;
+}
+#about .about-introduction > .btn { grid-column: 2; grid-row: 1; margin: 0; white-space: nowrap; }
+#about .about-education {
+  padding: 22px 24px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--white);
+}
+#about .about-education > h3 { margin-bottom: 14px; }
+#about .about-education p { margin: 7px 0; font-size: 14px; line-height: 1.7; }
+#about .about-skills { margin-top: 30px; scroll-margin-top: 24px; }
+#about .skill-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+#about .skill-grid article {
+  display: grid;
+  grid-template-columns: minmax(120px, .7fr) minmax(0, 2fr);
+  gap: 10px 18px;
+  align-items: center;
+  padding: 20px;
+  border-radius: 18px;
+}
+#about .skill-grid article > h3 { grid-column: 1; grid-row: 1; margin: 0; font-size: 16px; line-height: 1.4; }
+#about .skill-icons { grid-column: 2; grid-row: 1 / span 2; margin: 0; }
+#about .about-skill-links { grid-column: 1; grid-row: 2; align-self: start; font-size: 11px; line-height: 1.8; }
+#about .skill-icon-mark { width: 52px; height: 52px; border-radius: 14px; }
+#about .skill-icon img { width: 30px; height: 30px; }
+#about .skill-label { font-size: 10px; }
+#about .about-experience.is-revealed .about-timeline-rail::after {
+  animation: about-timeline-light 2.8s cubic-bezier(.4, 0, .2, 1) 1 both;
+}
+@keyframes about-timeline-light {
+  0% { transform: translateY(-100%); opacity: 0; }
+  12%, 80% { opacity: 1; }
+  100% { transform: translateY(100%); opacity: 0; }
+}
+@media (max-width: 1000px) {
+  #about .about-layout { gap: 28px; }
+  #about .about-experience { position: static; }
+  #about .skill-grid article { display: block; padding: 18px; }
+  #about .skill-grid article > h3 { margin-bottom: 18px; }
+  #about .about-skill-links { margin-top: 16px; }
+}
+@media (max-width: 700px) {
+  #about.home-about { padding: 34px 0 42px; }
+  #about .about-section-head { margin-bottom: 28px; }
+  #about .about-layout { grid-template-columns: minmax(0, 1fr); gap: 34px; }
+  #about .about-experience > h3 { margin-bottom: 22px; }
+  #about .about-event { padding-bottom: 24px; }
+  #about .about-introduction { gap: 16px; }
+  #about .about-introduction h3 { font-size: 26px; }
+  #about .about-introduction .about-summary { font-size: 14px; }
+  #about .about-education { padding: 20px; }
+  #about .skill-grid article { padding: 20px 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #about .about-experience.is-revealed .about-timeline-rail::after { animation: none; }
+}
+/* The existing Facebook destination is now part of the single contact footer. */
+body[data-page="index"] #contact .actions .btn[href^="https://www.facebook.com/"] {
+  --contact-start: #2366ce;
+  --contact-end: #1849a2;
+  --contact-shadow: #2366ce40;
 }

@@ -36,13 +36,14 @@ class Document(HTMLParser):
         if tag == 'iframe' and not urlsplit(attrs.get('src', '')).scheme:
             errors.append(f'{self.path}: local whole-page iframe')
 
-files = [ROOT / 'index.html', ROOT / 'about.html', *sorted((ROOT / 'pages').rglob('*.html'))]
+files = [ROOT / 'index.html', *sorted((ROOT / 'pages').rglob('*.html'))]
+redirects = [ROOT / 'about.html', ROOT / 'hoang-mon.html']
 docs = {}
-for path in files:
+for path in files + redirects:
     doc = Document(path)
     text = path.read_text()
     doc.feed(text)
-    if doc.main != 1: errors.append(f'{path}: expected one main, got {doc.main}')
+    if path in files and doc.main != 1: errors.append(f'{path}: expected one main, got {doc.main}')
     if 'base64,' in text: errors.append(f'{path}: embedded Base64 media')
     docs[path.resolve()] = doc
 for doc in docs.values():
@@ -62,4 +63,4 @@ for path in (ROOT / 'css').rglob('*.css'):
         if not urlsplit(ref).scheme and not (path.parent / ref).exists(): errors.append(f'{path}: missing CSS URL {ref}')
 if errors:
     print('\n'.join(errors)); sys.exit(1)
-print(f'PASS: {len(files)} pages, local references/anchors, IDs, media checksums and CSS URLs.')
+print(f'PASS: {len(files)} pages, {len(redirects)} legacy entries, local references/anchors, IDs, media checksums and CSS URLs.')

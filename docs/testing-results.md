@@ -164,3 +164,36 @@ At the user's request, removed all three figure captions and source links from t
 ### Clever selected-work heading style
 
 The two numbered selected-work headings now use italic text and `var(--cg)` (#139bb8), matching the contribution subtitle. Styles are scoped to the two `h2.cg-work-title` elements; other headings are unchanged. Static site integrity passes. No browser run was performed for this cosmetic change.
+
+### Thỉa và Ngáo visual opening
+
+The user authorized a layout update to make this page's first section more visual while preserving project content. The user explicitly chose to keep the existing introduction line; it is unchanged.
+
+The new static hero pairs prominent project typography with two photographic windows into the original TikTok screenshot. Either preview opens the complete original evidence image. The source media files are untouched; previews use CSS positioning only. The existing TikTok channel link is moved into the hero alongside an anchor to real evidence. Original context/contribution text, metrics and qualifications, insight, evidence descriptions, video captions and both videos remain. The following sections use a cleaner context/result layout and two-column video presentation on desktop. Page-only styling is in `css/pages/thia-va-ngao.css`; shared pages/navigation are unchanged.
+
+Verification:
+
+- Eight responsive/theme states (1440/1280/768/390px, light/dark): images load, no horizontal overflow and no JavaScript page errors.
+- DOM text comparison with the pre-change page confirms identical overview/contribution copy, evidence headings/descriptions, video captions, metric text and introduction. Original video sources/posters also match.
+- Both hero previews open the full original screenshot; original evidence lightbox and Escape close behavior pass.
+- Both existing videos start playback inline and in enlarged dialogs. No autoplay was added.
+- Hero evidence anchor, local files and HTTP subdirectory hosting pass.
+- Static integrity and original-media checksum checks pass.
+
+Evidence: [layout/interactions](audit/thia-va-ngao-layout.json), [preserved content](audit/thia-va-ngao-content.json), [desktop opening](audit/after/thia-va-ngao-1440.png), [mobile opening](audit/after/thia-va-ngao-390.png). The two retained screenshots show the first 1000px of the viewport and were visually inspected. No cross-browser, full-duration-video or external TikTok-availability claim is made.
+
+## About merged into the homepage
+
+The user requested replacing the homepage About preview and separate About content page with a full inline section. `index.html#about` now contains a desktop 30/70 layout: the five existing experience entries on the left; introduction, education, CV and ten tool labels/logos on the right. Small screens stack the columns. Existing personal facts, dates, role descriptions, education text, tool labels and CV destination match the prior About page. The existing homepage introductory paragraph is retained. The portrait remains in the existing homepage hero.
+
+`css/pages/about.css` now scopes the integrated design to #about. `js/pages/home-about.js` uses IntersectionObserver to reveal the timeline light once on first entry; its downward sweep lasts 2.8 seconds and respects reduced motion. Content stays visible without JavaScript. All portfolio headers now link directly to the homepage anchor. `about.html` remains a small redirect/fallback link for old URLs, and the old hash compatibility script no longer treats #about as a separate route. The existing contact footer retains Email/phone and now also includes the previous About Facebook destination.
+
+Checks performed in CocCoc:
+
+- Four widths (1440/1280/768/390), light/dark: desktop columns measured in a 3:7 ratio; mobile stacked; all ten tool labels present; no document overflow or JavaScript page errors.
+- Content comparison against the immediately previous About page: all five timeline entries, education text, role, tool labels and CV target match. All three contact destinations remain in the single footer.
+- Timeline starts on entry, has one animation iteration, completes with the light hidden, and remains revealed on returning. Reduced-motion content is visible without the animation.
+- Old About URL redirects correctly; direct #about has no redirect loop; navigation from the nested Clever page reaches the homepage section.
+- Local static content works with JavaScript disabled. Static checks pass for nine canonical pages plus two legacy entries, including anchors, local assets and original media hashes. New page script syntax passes.
+
+Evidence: [checks](audit/inline-about-checks.json), [desktop section](audit/after/home-about-1440.png), [mobile section](audit/after/home-about-390.png). Both viewport screenshots were visually inspected. The pre-change code backup is `/tmp/Portfolio_V11-before-inline-about.tar.gz`; no original media were modified. Checks do not establish behavior in other browser engines.
