@@ -1,0 +1,79 @@
+/* The approved Natural Editorial design stays local to its company canvas.
+   Container units preserve the width that the former iframe used for vw values. */
+.hoang-mon-canvas {
+  container: hoang-mon / inline-size;
+  background: #f5f2e9;
+  color: #343d32;
+  font: 16px/1.65 system-ui, sans-serif;
+  letter-spacing: normal;
+  border-radius: 22px;
+}
+.hoang-mon-canvas,
+.hoang-mon-canvas * { box-sizing: border-box; }
+.hoang-mon-content { max-width: 1200px; margin: auto; padding: 42px 24px; }
+.hoang-mon-canvas h1,
+.hoang-mon-canvas h2,
+.hoang-mon-canvas h3,
+.hoang-mon-canvas p,
+.hoang-mon-canvas figure { margin: 0; }
+.hoang-mon-canvas h1 { font: clamp(48px, 7cqw, 92px)/1 Georgia, serif; letter-spacing: -3px; }
+.hoang-mon-canvas h2 { font: clamp(30px, 4cqw, 48px)/1.15 Georgia, serif; letter-spacing: normal; margin-bottom: 24px; }
+.hoang-mon-canvas h3 { font-family: inherit; font-size: 21px; font-weight: 700; line-height: inherit; letter-spacing: normal; }
+.hoang-mon-canvas p { color: inherit; font: inherit; }
+.hoang-mon-canvas small,
+.hoang-mon-canvas .hm-eyebrow { letter-spacing: 2px; text-transform: uppercase; font-size: 12px; font-weight: 700; color: #64785c; }
+.hoang-mon-canvas section { padding: 48px 0; border-bottom: 1px solid #d8d7ca; }
+.hoang-mon-canvas .hm-back { color: inherit; font-size: 13px; text-decoration: underline; }
+.hoang-mon-canvas .hm-hero,
+.hoang-mon-canvas .hm-split { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center; }
+.hoang-mon-canvas .hm-hero p { margin-top: 15px; }
+.hoang-mon-canvas .hm-hero .hm-tag { font: italic 28px Georgia, serif; color: #64785c; }
+.hoang-mon-canvas .hm-collage { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; background: #e6e8da; padding: 12px; border-radius: 24px; }
+.hoang-mon-canvas .hm-collage img { width: 100%; border-radius: 12px; display: block; }
+.hoang-mon-canvas .hm-collage .hm-logo { aspect-ratio: 1; object-fit: cover; }
+.hoang-mon-canvas .hm-collage img:nth-child(2) { height: 100%; aspect-ratio: 1; object-fit: cover; }
+.hoang-mon-canvas .hm-stats,
+.hoang-mon-canvas .hm-three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 24px; }
+.hoang-mon-canvas .hm-stats { grid-template-columns: 1fr 1fr; }
+.hoang-mon-canvas .hm-tile { background: #fff9; border: 1px solid #fff; border-radius: 18px; padding: 22px; }
+.hoang-mon-canvas .hm-stat { font: 48px Georgia, serif; color: #385a42; }
+.hoang-mon-canvas .hm-campaign { background: #812e24; color: #fff7e7; border-radius: 24px; padding: 32px; margin-top: 28px; }
+.hoang-mon-canvas .hm-campaign .hm-eyebrow { color: #f4d4a2; }
+.hoang-mon-canvas .hm-split img { width: 100%; border-radius: 16px; }
+.hoang-mon-canvas .hm-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.hoang-mon-canvas .hm-gallery img { width: 100%; border-radius: 12px; cursor: zoom-in; display: block; }
+.hoang-mon-canvas .hm-gallery figcaption { font-size: 14px; padding: 8px 0; }
+.hoang-mon-canvas video { width: 100%; max-height: 520px; background: #222; border-radius: 18px; }
+.hoang-mon-canvas .hm-product-grid { grid-template-columns: repeat(4, 1fr); margin-top: 20px; }
+.hoang-mon-canvas .hm-product-grid img { aspect-ratio: 3/4; object-fit: cover; }
+.hoang-mon-canvas .hm-video-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.hoang-mon-canvas .hm-video-grid video { aspect-ratio: 9/16; object-fit: contain; max-height: 520px; }
+.hoang-mon-canvas .hm-video-grid figcaption { padding-top: 8px; }
+.hoang-mon-canvas .hm-book { background: #ded8c8; border-radius: 22px; padding: 24px; text-align: center; }
+.hoang-mon-canvas .hm-spread { display: flex; justify-content: center; perspective: 1600px; gap: 3px; }
+.hoang-mon-canvas .hm-spread img { width: 49%; max-height: 720px; object-fit: contain; object-position: center; box-shadow: 0 5px 15px #0002; cursor: zoom-in; background: #fff; }
+.hoang-mon-canvas .hm-spread img:only-child { width: 60%; }
+.hoang-mon-canvas .hm-spread.hm-turn { animation: hm-flip .35s ease; }
+@keyframes hm-flip { from { opacity: .45; transform: rotateY(-12deg); } to { opacity: 1; transform: rotateY(0); } }
+.hoang-mon-canvas button { border: 1px solid #a6ab97; background: #fff9; color: #344737; border-radius: 30px; padding: 10px 20px; cursor: pointer; font: inherit; }
+.hoang-mon-canvas button:disabled { opacity: .35; cursor: default; }
+.hoang-mon-canvas .hm-controls { display: flex; justify-content: center; align-items: center; gap: 16px; margin-top: 20px; }
+.hoang-mon-canvas .hm-zoom { position: fixed; inset: 0; margin: auto; width: fit-content; border: 0; background: #222; padding: 10px; max-width: 95vw; max-height: 95vh; }
+.hoang-mon-canvas .hm-zoom img { max-width: 90vw; max-height: 85vh; display: block; margin: auto; }
+.hoang-mon-canvas .hm-zoom::backdrop { background: #000b; }
+@container hoang-mon (max-width: 700px) {
+  .hoang-mon-canvas .hm-hero,
+  .hoang-mon-canvas .hm-split,
+  .hoang-mon-canvas .hm-three { grid-template-columns: 1fr; }
+  .hoang-mon-canvas .hm-gallery,
+  .hoang-mon-canvas .hm-product-grid { grid-template-columns: 1fr 1fr; }
+  .hoang-mon-canvas .hm-video-grid { grid-template-columns: 1fr; }
+  .hoang-mon-canvas .hm-book { padding: 10px; }
+  .hoang-mon-canvas .hm-spread img:only-child { width: 95%; }
+  .hoang-mon-canvas .hm-controls { gap: 6px; }
+  .hoang-mon-canvas button { padding: 8px 12px; }
+}
+/* Approved narrow-screen fix: keep the original result typography without clipping. */
+@container hoang-mon (max-width: 400px) {
+  .hoang-mon-canvas .hm-stats { grid-template-columns: minmax(0, 1fr); }
+}

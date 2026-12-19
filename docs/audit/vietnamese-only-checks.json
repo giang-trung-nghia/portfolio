@@ -1,0 +1,474 @@
+{
+  "pages": [
+    {
+      "file": "index.html",
+      "title": "Đàm Phương Thảo — Hồ sơ năng lực Marketing",
+      "states": [
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "dark": false
+        },
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "dark": true
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "dark": false
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "dark": true
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "dark": false
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "dark": true
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "dark": false
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "dark": true
+        }
+      ]
+    },
+    {
+      "file": "about.html",
+      "title": "Giới thiệu | Đàm Phương Thảo",
+      "states": [
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "dark": false
+        },
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "dark": true
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "dark": false
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "dark": true
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "dark": false
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "dark": true
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "dark": false
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "dark": true
+        }
+      ]
+    },
+    {
+      "file": "pages/tuyensinh247/index.html",
+      "title": "Tuyensinh247 | Đàm Phương Thảo",
+      "states": [
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "dark": false
+        },
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "dark": true
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "dark": false
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "dark": true
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "dark": false
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "dark": true
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "dark": false
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "dark": true
+        }
+      ]
+    },
+    {
+      "file": "pages/tuyensinh247/performance-marketing.html",
+      "title": "Quảng cáo Facebook / Marketing hiệu suất | Đàm Phương Thảo",
+      "states": [
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "dark": false
+        },
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "dark": true
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "dark": false
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "dark": true
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "dark": false
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "dark": true
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "dark": false
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "dark": true
+        }
+      ]
+    },
+    {
+      "file": "pages/tuyensinh247/marketing-automation.html",
+      "title": "Tự động hóa Marketing & AI | Đàm Phương Thảo",
+      "states": [
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "dark": false
+        },
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "dark": true
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "dark": false
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "dark": true
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "dark": false
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "dark": true
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "dark": false
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "dark": true
+        }
+      ]
+    },
+    {
+      "file": "pages/tuyensinh247/campaign-marketing.html",
+      "title": "Chiến dịch & thu hút khách hàng tiềm năng | Đàm Phương Thảo",
+      "states": [
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "dark": false
+        },
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "dark": true
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "dark": false
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "dark": true
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "dark": false
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "dark": true
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "dark": false
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "dark": true
+        }
+      ]
+    },
+    {
+      "file": "pages/tuyensinh247/content-marketing.html",
+      "title": "Marketing nội dung & mạng xã hội | Đàm Phương Thảo",
+      "states": [
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "dark": false
+        },
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "dark": true
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "dark": false
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "dark": true
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "dark": false
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "dark": true
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "dark": false
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "dark": true
+        }
+      ]
+    },
+    {
+      "file": "pages/clever-group/index.html",
+      "title": "Viết kịch bản video | Đàm Phương Thảo",
+      "states": [
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "dark": false
+        },
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "dark": true
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "dark": false
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "dark": true
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "dark": false
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "dark": true
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "dark": false
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "dark": true
+        }
+      ]
+    },
+    {
+      "file": "pages/hoang-mon/index.html",
+      "title": "Hoàng Môn | Đàm Phương Thảo",
+      "states": [
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "dark": false
+        },
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "dark": true
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "dark": false
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "dark": true
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "dark": false
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "dark": true
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "dark": false
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "dark": true
+        }
+      ]
+    },
+    {
+      "file": "pages/thia-va-ngao/index.html",
+      "title": "Phát triển kênh & sáng tạo nội dung | Đàm Phương Thảo",
+      "states": [
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "dark": false
+        },
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "dark": true
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "dark": false
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "dark": true
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "dark": false
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "dark": true
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "dark": false
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "dark": true
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "10pages x4widths x2themes, Vietnamese ignores old English preference",
+    "gallery cloned HTML template, image load, Vietnamese close",
+    "video dialog playback from HTML template",
+    "HTML-authored six-page magazine, backwards/forwards/images/zoom",
+    "all5 campaign posts/photo/caption/proof/keyboard/static controls",
+    "all10 pages static Vietnamese file:// without JS; magazine cover present",
+    "file:// interactive Campaign/magazine"
+  ],
+  "errors": []
+}

@@ -1,0 +1,325 @@
+{
+  "pages": [
+    {
+      "file": "index.html",
+      "viewports": [
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "broken": [],
+          "main": 1
+        }
+      ],
+      "vi": "Đàm Phương Thảo — Marketing Portfolio",
+      "en": "Đàm Phương Thảo — Marketing Portfolio",
+      "lang": "en"
+    },
+    {
+      "file": "about.html",
+      "viewports": [
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "broken": [],
+          "main": 1
+        }
+      ],
+      "vi": "About | Đàm Phương Thảo",
+      "en": "About | Đàm Phương Thảo",
+      "lang": "en"
+    },
+    {
+      "file": "pages/tuyensinh247/index.html",
+      "viewports": [
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "broken": [],
+          "main": 1
+        }
+      ],
+      "vi": "Tuyensinh247 | Đàm Phương Thảo",
+      "en": "Tuyensinh247 | Đàm Phương Thảo",
+      "lang": "en"
+    },
+    {
+      "file": "pages/tuyensinh247/performance-marketing.html",
+      "viewports": [
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "broken": [],
+          "main": 1
+        }
+      ],
+      "vi": "Facebook Ads / Performance Marketing | Đàm Phương Thảo",
+      "en": "Facebook Ads / Performance Marketing | Đàm Phương Thảo",
+      "lang": "en"
+    },
+    {
+      "file": "pages/tuyensinh247/marketing-automation.html",
+      "viewports": [
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "broken": [],
+          "main": 1
+        }
+      ],
+      "vi": "Marketing Automation & AI | Đàm Phương Thảo",
+      "en": "Marketing Automation & AI | Đàm Phương Thảo",
+      "lang": "en"
+    },
+    {
+      "file": "pages/tuyensinh247/campaign-marketing.html",
+      "viewports": [
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "broken": [],
+          "main": 1
+        }
+      ],
+      "vi": "Campaign Marketing & Lead Generation | Đàm Phương Thảo",
+      "en": "Campaign Marketing & Lead Generation | Đàm Phương Thảo",
+      "lang": "en"
+    },
+    {
+      "file": "pages/tuyensinh247/content-marketing.html",
+      "viewports": [
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "broken": [],
+          "main": 1
+        }
+      ],
+      "vi": "Content Marketing & Social Media | Đàm Phương Thảo",
+      "en": "Content Marketing & Social Media | Đàm Phương Thảo",
+      "lang": "en"
+    },
+    {
+      "file": "pages/clever-group/index.html",
+      "viewports": [
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "broken": [],
+          "main": 1
+        }
+      ],
+      "vi": "Viết kịch bản video | Đàm Phương Thảo",
+      "en": "Video Scriptwriting | Đàm Phương Thảo",
+      "lang": "en"
+    },
+    {
+      "file": "pages/hoang-mon/index.html",
+      "viewports": [
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "broken": [],
+          "main": 1
+        }
+      ],
+      "vi": "Hoàng Môn | Đàm Phương Thảo",
+      "en": "Hoàng Môn | Đàm Phương Thảo",
+      "lang": "en"
+    },
+    {
+      "file": "pages/thia-va-ngao/index.html",
+      "viewports": [
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "broken": [],
+          "main": 1
+        },
+        {
+          "width": 390,
+          "scroll": 390,
+          "broken": [],
+          "main": 1
+        }
+      ],
+      "vi": "Phát triển kênh & sáng tạo nội dung | Đàm Phương Thảo",
+      "en": "Channel Development & Content Creation | Đàm Phương Thảo",
+      "lang": "en"
+    }
+  ],
+  "errors": []
+}

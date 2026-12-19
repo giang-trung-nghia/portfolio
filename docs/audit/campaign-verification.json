@@ -1,0 +1,570 @@
+[
+  {
+    "width": 1440,
+    "host": 1320,
+    "scroll": 1440,
+    "before": [
+      {
+        "selector": ".hero",
+        "width": 1320,
+        "height": 501.109375,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "52px 0px 44px",
+        "gap": "normal",
+        "display": "grid",
+        "columns": "554.391px 726px"
+      },
+      {
+        "selector": ".hero h1",
+        "width": 554.390625,
+        "height": 159.46875,
+        "font": "700 75.24px / 79.7544px Arial, sans-serif",
+        "fontSize": "75.24px",
+        "padding": "0px",
+        "gap": "normal",
+        "display": "block",
+        "columns": "none"
+      },
+      {
+        "selector": ".story:not([hidden])",
+        "width": 1320,
+        "height": 514,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "34px",
+        "gap": "normal",
+        "display": "grid",
+        "columns": "487.5px 712.5px"
+      },
+      {
+        "selector": ".story:not([hidden]) h2",
+        "width": 487.5,
+        "height": 92.34375,
+        "font": "700 43.56px / 46.1736px Arial, sans-serif",
+        "fontSize": "43.56px",
+        "padding": "0px",
+        "gap": "normal",
+        "display": "block",
+        "columns": "none"
+      },
+      {
+        "selector": ".social",
+        "width": 1320,
+        "height": 653.625,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "39.5938px",
+        "gap": "5%",
+        "display": "grid",
+        "columns": "371.641px 805.234px"
+      },
+      {
+        "selector": ".metrics",
+        "width": 1248,
+        "height": 93.390625,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "0px",
+        "gap": "normal",
+        "display": "grid",
+        "columns": "624px 624px"
+      }
+    ],
+    "after": [
+      {
+        "selector": ".cm-hero",
+        "width": 1320,
+        "height": 501.109375,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "52px 0px 44px",
+        "gap": "normal",
+        "display": "grid",
+        "columns": "554.391px 726px"
+      },
+      {
+        "selector": ".cm-hero h1",
+        "width": 554.390625,
+        "height": 159.46875,
+        "font": "700 75.24px / 79.7544px Arial, sans-serif",
+        "fontSize": "75.24px",
+        "padding": "0px",
+        "gap": "normal",
+        "display": "block",
+        "columns": "none"
+      },
+      {
+        "selector": ".cm-story:not([hidden])",
+        "width": 1320,
+        "height": 514,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "34px",
+        "gap": "normal",
+        "display": "grid",
+        "columns": "487.5px 712.5px"
+      },
+      {
+        "selector": ".cm-story:not([hidden]) h2",
+        "width": 487.5,
+        "height": 92.34375,
+        "font": "700 43.56px / 46.1736px Arial, sans-serif",
+        "fontSize": "43.56px",
+        "padding": "0px",
+        "gap": "normal",
+        "display": "block",
+        "columns": "none"
+      },
+      {
+        "selector": ".cm-social",
+        "width": 1320,
+        "height": 653.625,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "39.5938px",
+        "gap": "5%",
+        "display": "grid",
+        "columns": "371.641px 805.234px"
+      },
+      {
+        "selector": ".cm-metrics",
+        "width": 1248,
+        "height": 93.390625,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "0px",
+        "gap": "normal",
+        "display": "grid",
+        "columns": "624px 624px"
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "host": 1176,
+    "scroll": 1280,
+    "before": [
+      {
+        "selector": ".hero",
+        "width": 1176,
+        "height": 461.5,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "52px 0px 44px",
+        "gap": "normal",
+        "display": "grid",
+        "columns": "493.906px 646.797px"
+      },
+      {
+        "selector": ".hero h1",
+        "width": 493.90625,
+        "height": 142.09375,
+        "font": "700 67.032px / 71.0539px Arial, sans-serif",
+        "fontSize": "67.032px",
+        "padding": "0px",
+        "gap": "normal",
+        "display": "block",
+        "columns": "none"
+      },
+      {
+        "selector": ".story:not([hidden])",
+        "width": 1176,
+        "height": 512.03125,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "34px",
+        "gap": "normal",
+        "display": "grid",
+        "columns": "431.328px 630.406px"
+      },
+      {
+        "selector": ".story:not([hidden]) h2",
+        "width": 431.328125,
+        "height": 82.28125,
+        "font": "700 38.808px / 41.1365px Arial, sans-serif",
+        "fontSize": "38.808px",
+        "padding": "0px",
+        "gap": "normal",
+        "display": "block",
+        "columns": "none"
+      },
+      {
+        "selector": ".social",
+        "width": 1176,
+        "height": 644.96875,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "35.2656px",
+        "gap": "5%",
+        "display": "grid",
+        "columns": "331.031px 717.266px"
+      },
+      {
+        "selector": ".metrics",
+        "width": 1104,
+        "height": 86.78125,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "0px",
+        "gap": "normal",
+        "display": "grid",
+        "columns": "552px 552px"
+      }
+    ],
+    "after": [
+      {
+        "selector": ".cm-hero",
+        "width": 1176,
+        "height": 461.5,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "52px 0px 44px",
+        "gap": "normal",
+        "display": "grid",
+        "columns": "493.906px 646.797px"
+      },
+      {
+        "selector": ".cm-hero h1",
+        "width": 493.90625,
+        "height": 142.09375,
+        "font": "700 67.032px / 71.0539px Arial, sans-serif",
+        "fontSize": "67.032px",
+        "padding": "0px",
+        "gap": "normal",
+        "display": "block",
+        "columns": "none"
+      },
+      {
+        "selector": ".cm-story:not([hidden])",
+        "width": 1176,
+        "height": 512.03125,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "34px",
+        "gap": "normal",
+        "display": "grid",
+        "columns": "431.328px 630.406px"
+      },
+      {
+        "selector": ".cm-story:not([hidden]) h2",
+        "width": 431.328125,
+        "height": 82.28125,
+        "font": "700 38.808px / 41.1365px Arial, sans-serif",
+        "fontSize": "38.808px",
+        "padding": "0px",
+        "gap": "normal",
+        "display": "block",
+        "columns": "none"
+      },
+      {
+        "selector": ".cm-social",
+        "width": 1176,
+        "height": 644.96875,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "35.2656px",
+        "gap": "5%",
+        "display": "grid",
+        "columns": "331.031px 717.266px"
+      },
+      {
+        "selector": ".cm-metrics",
+        "width": 1104,
+        "height": 86.78125,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "0px",
+        "gap": "normal",
+        "display": "grid",
+        "columns": "552px 552px"
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "host": 720,
+    "scroll": 768,
+    "before": [
+      {
+        "selector": ".hero",
+        "width": 720,
+        "height": 772.3125,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "28px 0px",
+        "gap": "23px",
+        "display": "grid",
+        "columns": "720px"
+      },
+      {
+        "selector": ".hero h1",
+        "width": 720,
+        "height": 135.65625,
+        "font": "700 64px / 67.84px Arial, sans-serif",
+        "fontSize": "64px",
+        "padding": "0px",
+        "gap": "normal",
+        "display": "block",
+        "columns": "none"
+      },
+      {
+        "selector": ".story:not([hidden])",
+        "width": 720,
+        "height": 709.203125,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "18px",
+        "gap": "23px",
+        "display": "grid",
+        "columns": "682px"
+      },
+      {
+        "selector": ".story:not([hidden]) h2",
+        "width": 682,
+        "height": 33.90625,
+        "font": "700 32px / 33.92px Arial, sans-serif",
+        "fontSize": "32px",
+        "padding": "0px",
+        "gap": "normal",
+        "display": "block",
+        "columns": "none"
+      },
+      {
+        "selector": ".social",
+        "width": 720,
+        "height": 1397.6875,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "18px",
+        "gap": "18px",
+        "display": "grid",
+        "columns": "682px"
+      },
+      {
+        "selector": ".metrics",
+        "width": 676,
+        "height": 46,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "0px",
+        "gap": "18px",
+        "display": "grid",
+        "columns": "329px 329px"
+      }
+    ],
+    "after": [
+      {
+        "selector": ".cm-hero",
+        "width": 720,
+        "height": 772.3125,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "28px 0px",
+        "gap": "23px",
+        "display": "grid",
+        "columns": "720px"
+      },
+      {
+        "selector": ".cm-hero h1",
+        "width": 720,
+        "height": 135.65625,
+        "font": "700 64px / 67.84px Arial, sans-serif",
+        "fontSize": "64px",
+        "padding": "0px",
+        "gap": "normal",
+        "display": "block",
+        "columns": "none"
+      },
+      {
+        "selector": ".cm-story:not([hidden])",
+        "width": 720,
+        "height": 709.203125,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "18px",
+        "gap": "23px",
+        "display": "grid",
+        "columns": "682px"
+      },
+      {
+        "selector": ".cm-story:not([hidden]) h2",
+        "width": 682,
+        "height": 33.90625,
+        "font": "700 32px / 33.92px Arial, sans-serif",
+        "fontSize": "32px",
+        "padding": "0px",
+        "gap": "normal",
+        "display": "block",
+        "columns": "none"
+      },
+      {
+        "selector": ".cm-social",
+        "width": 720,
+        "height": 1397.6875,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "18px",
+        "gap": "18px",
+        "display": "grid",
+        "columns": "682px"
+      },
+      {
+        "selector": ".cm-metrics",
+        "width": 676,
+        "height": 46,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "0px",
+        "gap": "18px",
+        "display": "grid",
+        "columns": "329px 329px"
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "host": 358,
+    "scroll": 390,
+    "before": [
+      {
+        "selector": ".hero",
+        "width": 358,
+        "height": 572.078125,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "28px 0px",
+        "gap": "23px",
+        "display": "grid",
+        "columns": "358px"
+      },
+      {
+        "selector": ".hero h1",
+        "width": 358,
+        "height": 91.15625,
+        "font": "700 43px / 45.58px Arial, sans-serif",
+        "fontSize": "43px",
+        "padding": "0px",
+        "gap": "normal",
+        "display": "block",
+        "columns": "none"
+      },
+      {
+        "selector": ".story:not([hidden])",
+        "width": 358,
+        "height": 738.5625,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "18px",
+        "gap": "23px",
+        "display": "grid",
+        "columns": "320px"
+      },
+      {
+        "selector": ".story:not([hidden]) h2",
+        "width": 320,
+        "height": 67.8125,
+        "font": "700 32px / 33.92px Arial, sans-serif",
+        "fontSize": "32px",
+        "padding": "0px",
+        "gap": "normal",
+        "display": "block",
+        "columns": "none"
+      },
+      {
+        "selector": ".social",
+        "width": 358,
+        "height": 1276.9375,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "18px",
+        "gap": "18px",
+        "display": "grid",
+        "columns": "320px"
+      },
+      {
+        "selector": ".metrics",
+        "width": 314,
+        "height": 88.4375,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "0px",
+        "gap": "18px",
+        "display": "grid",
+        "columns": "148px 148px"
+      }
+    ],
+    "after": [
+      {
+        "selector": ".cm-hero",
+        "width": 358,
+        "height": 572.078125,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "28px 0px",
+        "gap": "23px",
+        "display": "grid",
+        "columns": "358px"
+      },
+      {
+        "selector": ".cm-hero h1",
+        "width": 358,
+        "height": 91.15625,
+        "font": "700 43px / 45.58px Arial, sans-serif",
+        "fontSize": "43px",
+        "padding": "0px",
+        "gap": "normal",
+        "display": "block",
+        "columns": "none"
+      },
+      {
+        "selector": ".cm-story:not([hidden])",
+        "width": 358,
+        "height": 738.5625,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "18px",
+        "gap": "23px",
+        "display": "grid",
+        "columns": "320px"
+      },
+      {
+        "selector": ".cm-story:not([hidden]) h2",
+        "width": 320,
+        "height": 67.8125,
+        "font": "700 32px / 33.92px Arial, sans-serif",
+        "fontSize": "32px",
+        "padding": "0px",
+        "gap": "normal",
+        "display": "block",
+        "columns": "none"
+      },
+      {
+        "selector": ".cm-social",
+        "width": 358,
+        "height": 1276.9375,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "18px",
+        "gap": "18px",
+        "display": "grid",
+        "columns": "320px"
+      },
+      {
+        "selector": ".cm-metrics",
+        "width": 314,
+        "height": 88.4375,
+        "font": "16px / 25.28px Arial, sans-serif",
+        "fontSize": "16px",
+        "padding": "0px",
+        "gap": "18px",
+        "display": "grid",
+        "columns": "148px 148px"
+      }
+    ]
+  },
+  {
+    "interactions": "PASS: five post selectors, photo dialogs, caption dialogs, modal arrow keys, escape, proof, VI/EN headings/captions",
+    "errors": []
+  }
+]

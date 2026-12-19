@@ -1,0 +1,58 @@
+/* Three selected case studies share the full container width. */
+body[data-page="companyts"] #ts-work .featured-grid {
+  display: flex;
+  flex-wrap: nowrap;
+  width: 100%;
+  max-width: none;
+  gap: 20px;
+}
+body[data-page="companyts"] #ts-work .area-card {
+  flex: 1 1 0;
+  min-width: 0;
+}
+@media (max-width: 620px) {
+  body[data-page="companyts"] #ts-work .featured-grid {
+    gap: 8px;
+  }
+  body[data-page="companyts"] #ts-work .ts-ed-title {
+    font-size: clamp(14px, 11cqw, 22px);
+  }
+  body[data-page="companyts"] #ts-work .ts-editorial {
+    padding: 8%;
+  }
+  body[data-page="companyts"] #ts-work .ts-ed-top {
+    padding-right: 28px;
+    font-size: 8px;
+    letter-spacing: .03em;
+  }
+  body[data-page="companyts"] #ts-work .ts-ed-top span:last-child {
+    flex-shrink: 0;
+  }
+  body[data-page="companyts"] #ts-work .ts-ed-label {
+    font-size: 8px;
+    letter-spacing: .02em;
+  }
+  body[data-page="companyts"] #ts-work .project-arrow {
+    top: 5px;
+    right: 5px;
+    padding: 3px 5px;
+    border-radius: 7px;
+    font-size: 12px;
+    scale: 1;
+  }
+}
+/* Hero images have only a thin white frame, without caption panels. */
+body[data-page="companyts"] .ts-public-media figure {
+  padding: 0;
+  border: 2px solid #fff;
+  border-radius: 12px;
+  background: none;
+  box-shadow: none;
+  overflow: hidden;
+}
+body[data-page="companyts"] .ts-public-media figure img {
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}

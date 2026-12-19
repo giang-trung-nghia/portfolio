@@ -1,8 +1,10 @@
 # Portfolio V11 — audit and proposed refactor
 
-Date: 19 December 2026. Status: **proposal awaiting approval**.
+Date: 19 December 2026. Status: **approved and implemented; subsequently changed to Vietnamese-only content at the user’s request**.
+> Current architecture: the user subsequently requested Vietnamese-only HTML. Translation dictionaries, language controls and the language runtime were removed. The original audit/proposal below records the earlier bilingual state. See README and testing results for current maintenance rules.
 
-This document completes the source audit and presents the architecture for review. No website HTML, styling, scripts or original media have been changed. Phase 3 starts only after approval, as requested in section 15 of the supplied brief. This is a structural refactor of the existing approved design and content.
+
+The user approved this proposal on 19 December 2026. The sections below retain the original audit and proposed architecture as historical context. Implementation is complete; see [testing results and final changes](testing-results.md) and [README](../README.md) for the actual final structure and verification. This is a structural refactor of the existing approved design and content.
 
 ## 1. Current project
 
@@ -13,7 +15,7 @@ Portfolio_V11/
 └── assets/                67 original files, 149,127,511 bytes
 ```
 
-There is no Git repository, package manifest, build process, framework, external script dependency or local project guidance file. Existing font stacks use locally available fonts. Main portfolio typography resolves to Arial/Segoe UI; Hoàng Môn uses Georgia headings and system-ui body text. The embedded campaign uses Arial.
+At the original audit there was no Git repository, package manifest, build process, framework, external script dependency or local project guidance file. Git snapshot `349ef03` was present before implementation and preserves the original site. Existing font stacks use locally available fonts. Main portfolio typography resolves to Arial/Segoe UI; Hoàng Môn uses Georgia headings and system-ui body text. The embedded campaign uses Arial.
 
 The asset directory contains 42 WebP images, 6 JPEG images, 18 MP4 videos and the existing CV PDF. The [asset inventory](audit/asset-inventory.csv) records every original asset's size, SHA-256 checksum, format, dimensions, video metadata and reference classification. No assets will be deleted.
 
@@ -233,4 +235,4 @@ Final deliverables after implementation: working static site, final directory tr
 - Hoàng Môn's 390px embedded mobile layout has an inner scroll width of 433px inside a 358px frame, clipping content. The result tile containing the 48px “Toplist” stat forces the grid beyond the viewport. The proposal includes a minimal responsive containment/wrapping correction after extraction, preserving the approved typography, colors and desktop layout. See the baseline record for measurements.
 - Hoàng Môn lacks full existing English translations and a source-defined dark editorial theme. Preserve and report these gaps without inventing content/design.
 
-No bug fixes or runtime changes have been made during this audit. Approval of this proposal permits the structural work above; it does not permit redesign, rewritten copy, new case studies, generated media or fabricated results.
+The audit itself made no runtime changes. The approved implementation is recorded in the testing results. Approval does not permit redesign, rewritten copy, new case studies, generated media or fabricated results.

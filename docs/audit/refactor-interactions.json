@@ -1,0 +1,113 @@
+{
+  "checks": [
+    "subdirectory URLs,preferences across actual pages and reload",
+    "Clever image zoom/Escape",
+    "browser back/forward",
+    "performance image gallery",
+    "six-page magazine forwards/backwards/zoom",
+    "all19 local video playback starts",
+    "file:// home/Clever/Hoang Mon/Campaign",
+    "legacy hash redirect and anchor",
+    "legacy Hoang Mon URL",
+    "CV200 PDF",
+    "denied storage fallback toggles"
+  ],
+  "videos": [
+    {
+      "src": null,
+      "time": 0.101148,
+      "played": true
+    },
+    {
+      "src": "../../assets/videos/tuyensinh247/social-1.mp4",
+      "time": 0.10046,
+      "played": true
+    },
+    {
+      "src": "../../assets/videos/tuyensinh247/social-2.mp4",
+      "time": 0.100406,
+      "played": true
+    },
+    {
+      "src": "../../assets/videos/tuyensinh247/social-3.mp4",
+      "time": 0.10083,
+      "played": true
+    },
+    {
+      "src": "../../assets/videos/tuyensinh247/social-5.mp4",
+      "time": 0.101504,
+      "played": true
+    },
+    {
+      "src": "../../assets/videos/tuyensinh247/social-6.mp4",
+      "time": 0.100933,
+      "played": true
+    },
+    {
+      "src": "../../assets/videos/tuyensinh247/social-7.mp4",
+      "time": 0.102592,
+      "played": true
+    },
+    {
+      "src": "../../assets/videos/tuyensinh247/social-8.mp4",
+      "time": 0.101073,
+      "played": true
+    },
+    {
+      "src": "../../assets/videos/tuyensinh247/social-9.mp4",
+      "time": 0.101793,
+      "played": true
+    },
+    {
+      "src": "../../assets/videos/tuyensinh247/social-10.mp4",
+      "time": 0.102828,
+      "played": true
+    },
+    {
+      "src": "../../assets/videos/clever-group/clever-1.mp4",
+      "time": 0.101801,
+      "played": true
+    },
+    {
+      "src": "../../assets/videos/clever-group/clever-2.mp4",
+      "time": 0.10208,
+      "played": true
+    },
+    {
+      "src": "../../assets/videos/clever-group/clever-3.mp4",
+      "time": 0.102233,
+      "played": true
+    },
+    {
+      "src": "../../assets/videos/hoang-mon/hm-f247beae4851d6a5.mp4",
+      "time": 0.101119,
+      "played": true
+    },
+    {
+      "src": "../../assets/videos/hoang-mon/hm-063a0020f879541d.mp4",
+      "time": 0.101089,
+      "played": true
+    },
+    {
+      "src": "../../assets/videos/hoang-mon/hm-1cf933d5b529471f.mp4",
+      "time": 0.102664,
+      "played": true
+    },
+    {
+      "src": null,
+      "time": 0.102823,
+      "played": true
+    },
+    {
+      "src": null,
+      "time": 0.10011,
+      "played": true
+    },
+    {
+      "src": "../../assets/videos/tuyensinh247/campaign-tiktok.mp4",
+      "time": 0.102056,
+      "played": true
+    }
+  ],
+  "errors": []
+}
