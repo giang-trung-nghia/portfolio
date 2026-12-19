@@ -1,0 +1,755 @@
+{
+  "errors": [
+    {
+      "kind": "console",
+      "message": "Failed to load resource: the server responded with a status of 404 (File not found)",
+      "location": {
+        "url": "http://127.0.0.1:8769/favicon.ico",
+        "line": 0,
+        "column": 0,
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "url": "http://127.0.0.1:8769/index.html#hoangmon"
+    },
+    {
+      "kind": "console",
+      "message": "Executing inline script violates the following Content Security Policy directive 'script-src *.facebook.com *.fbcdn.net *.facebook.net 127.0.0.1:* 'nonce-oDkL2ZId' blob: 'self' connect.facebook.net 'wasm-unsafe-eval' https://accounts.google.com https://*.google-analytics.com *.google.com'. Either the 'unsafe-inline' keyword, a hash ('sha256-kbAFokj4yIMkXILSkO/YUsFCJfft1RwPV9euX/zBGls='), or a nonce ('nonce-...') is required to enable inline execution. The action has been blocked.",
+      "location": {
+        "url": "",
+        "line": 85,
+        "column": 0,
+        "lineNumber": 85,
+        "columnNumber": 0
+      },
+      "url": "http://127.0.0.1:8769/index.html#performance"
+    }
+  ],
+  "magazine": [
+    {
+      "count": "1 / 6",
+      "pages": [
+        {
+          "src": "assets/hm-179cd61c1dc9a533.webp",
+          "alt": "Trang 1",
+          "loaded": true
+        }
+      ],
+      "prevDisabled": true,
+      "nextDisabled": false
+    },
+    {
+      "count": "2–3 / 6",
+      "pages": [
+        {
+          "src": "assets/hm-67fd0b7a9759fbdb.webp",
+          "alt": "Trang 2",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-6ce961138e09bfe8.webp",
+          "alt": "Trang 3",
+          "loaded": true
+        }
+      ],
+      "prevDisabled": false,
+      "nextDisabled": false
+    },
+    {
+      "count": "4–5 / 6",
+      "pages": [
+        {
+          "src": "assets/hm-b931ae09410879e7.webp",
+          "alt": "Trang 4",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-b706036bfc2824c2.webp",
+          "alt": "Trang 5",
+          "loaded": true
+        }
+      ],
+      "prevDisabled": false,
+      "nextDisabled": false
+    },
+    {
+      "count": "6 / 6",
+      "pages": [
+        {
+          "src": "assets/hm-ed0711ff39b2f1e8.webp",
+          "alt": "Trang 6",
+          "loaded": true
+        }
+      ],
+      "prevDisabled": false,
+      "nextDisabled": true
+    },
+    {
+      "count": "4–5 / 6",
+      "pages": [
+        {
+          "src": "assets/hm-b931ae09410879e7.webp",
+          "alt": "Trang 4",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-b706036bfc2824c2.webp",
+          "alt": "Trang 5",
+          "loaded": true
+        }
+      ],
+      "prevDisabled": false,
+      "nextDisabled": false
+    },
+    {
+      "count": "2–3 / 6",
+      "pages": [
+        {
+          "src": "assets/hm-67fd0b7a9759fbdb.webp",
+          "alt": "Trang 2",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-6ce961138e09bfe8.webp",
+          "alt": "Trang 3",
+          "loaded": true
+        }
+      ],
+      "prevDisabled": false,
+      "nextDisabled": false
+    },
+    {
+      "count": "1 / 6",
+      "pages": [
+        {
+          "src": "assets/hm-179cd61c1dc9a533.webp",
+          "alt": "Trang 1",
+          "loaded": true
+        }
+      ],
+      "prevDisabled": true,
+      "nextDisabled": false
+    }
+  ],
+  "file": [
+    {
+      "url": "file:///Users/macbook/Projects/Portfolio_V11/index.html",
+      "title": "Đàm Phương Thảo — Marketing Portfolio",
+      "main": "ĐÀM PHƯƠNG THẢO.\nMARKETING EXECUTIVE\n\nTừ insight khách hàng đến chiến dịch Marketing, với dữ liệu và",
+      "images": [
+        {
+          "src": "assets/portrait.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/ts247-symbol.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/clever-logo.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hoang-logo.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/tiktok-proof.webp",
+          "loaded": true
+        }
+      ],
+      "frames": []
+    },
+    {
+      "url": "file:///Users/macbook/Projects/Portfolio_V11/index.html#clever",
+      "title": "Viết kịch bản video | Đàm Phương Thảo",
+      "main": "← Các doanh nghiệp\n02 / AGENCY EXPERIENCE\nClever Group.\nFrom brief to creative.\nSocial Production In",
+      "images": [
+        {
+          "src": "assets/cg-office.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/clever-logo.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/cg-team.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/cg-tiktok.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/clever-copy1.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/clever-copy2.webp",
+          "loaded": true
+        }
+      ],
+      "frames": []
+    },
+    {
+      "url": "file:///Users/macbook/Projects/Portfolio_V11/index.html#hoangmon",
+      "title": "Chiến dịch thương hiệu & cộng đồng | Đàm Phương Thảo",
+      "main": "← Các doanh nghiệp\nMở trang Hoàng Môn riêng ↗",
+      "images": [],
+      "frames": [
+        {
+          "id": "hoang-frame",
+          "src": "hoang-mon.html"
+        }
+      ]
+    },
+    {
+      "route": "file-hoang-inner",
+      "count": "1 / 6",
+      "title": "Hoàng Môn."
+    }
+  ],
+  "videos": [
+    {
+      "route": "performance",
+      "index": 0,
+      "src": "http://127.0.0.1:8769/assets/education.mp4",
+      "played": true,
+      "currentTime": 0.141494,
+      "readyState": 4,
+      "duration": 121.487007
+    },
+    {
+      "route": "creative",
+      "index": 0,
+      "src": "http://127.0.0.1:8769/assets/social-1.mp4",
+      "played": true,
+      "currentTime": 0.140335,
+      "readyState": 4,
+      "duration": 84.450998
+    },
+    {
+      "route": "creative",
+      "index": 1,
+      "src": "http://127.0.0.1:8769/assets/social-2.mp4",
+      "played": true,
+      "currentTime": 0.140734,
+      "readyState": 4,
+      "duration": 84.613991
+    },
+    {
+      "route": "creative",
+      "index": 2,
+      "src": "http://127.0.0.1:8769/assets/social-3.mp4",
+      "played": true,
+      "currentTime": 0.139287,
+      "readyState": 4,
+      "duration": 292.548005
+    },
+    {
+      "route": "creative",
+      "index": 3,
+      "src": "http://127.0.0.1:8769/assets/social-5.mp4",
+      "played": true,
+      "currentTime": 0.141201,
+      "readyState": 4,
+      "duration": 122.648005
+    },
+    {
+      "route": "creative",
+      "index": 4,
+      "src": "http://127.0.0.1:8769/assets/social-6.mp4",
+      "played": true,
+      "currentTime": 0.140555,
+      "readyState": 4,
+      "duration": 71.066667
+    },
+    {
+      "route": "creative",
+      "index": 5,
+      "src": "http://127.0.0.1:8769/assets/social-7.mp4",
+      "played": true,
+      "currentTime": 0.140131,
+      "readyState": 4,
+      "duration": 63.806984
+    },
+    {
+      "route": "creative",
+      "index": 6,
+      "src": "http://127.0.0.1:8769/assets/social-8.mp4",
+      "played": true,
+      "currentTime": 0.140087,
+      "readyState": 4,
+      "duration": 70.308005
+    },
+    {
+      "route": "creative",
+      "index": 7,
+      "src": "http://127.0.0.1:8769/assets/social-9.mp4",
+      "played": true,
+      "currentTime": 0.14018,
+      "readyState": 4,
+      "duration": 32.018005
+    },
+    {
+      "route": "creative",
+      "index": 8,
+      "src": "http://127.0.0.1:8769/assets/social-10.mp4",
+      "played": true,
+      "currentTime": 0.143893,
+      "readyState": 4,
+      "duration": 28.866667
+    },
+    {
+      "route": "clever",
+      "index": 0,
+      "src": "http://127.0.0.1:8769/assets/clever-1.mp4",
+      "played": true,
+      "currentTime": 0.141826,
+      "readyState": 4,
+      "duration": 53.245011
+    },
+    {
+      "route": "clever",
+      "index": 1,
+      "src": "http://127.0.0.1:8769/assets/clever-2.mp4",
+      "played": true,
+      "currentTime": 0.142553,
+      "readyState": 4,
+      "duration": 64.690998
+    },
+    {
+      "route": "clever",
+      "index": 2,
+      "src": "http://127.0.0.1:8769/assets/clever-3.mp4",
+      "played": true,
+      "currentTime": 0.142335,
+      "readyState": 4,
+      "duration": 45.163991
+    },
+    {
+      "route": "tiktok",
+      "index": 0,
+      "src": "http://127.0.0.1:8769/assets/ugc-1.mp4",
+      "played": true,
+      "currentTime": 0.141334,
+      "readyState": 4,
+      "duration": 27.330998
+    },
+    {
+      "route": "tiktok",
+      "index": 1,
+      "src": "http://127.0.0.1:8769/assets/ugc-2.mp4",
+      "played": true,
+      "currentTime": 0.142075,
+      "readyState": 4,
+      "duration": 87.733333
+    },
+    {
+      "route": "hoangmon",
+      "index": 0,
+      "src": "http://127.0.0.1:8769/assets/hm-f247beae4851d6a5.mp4",
+      "played": true,
+      "currentTime": 0.140433,
+      "readyState": 4,
+      "duration": 55.750998
+    },
+    {
+      "route": "hoangmon",
+      "index": 1,
+      "src": "http://127.0.0.1:8769/assets/hm-063a0020f879541d.mp4",
+      "played": true,
+      "currentTime": 0.143131,
+      "readyState": 4,
+      "duration": 103.907007
+    },
+    {
+      "route": "hoangmon",
+      "index": 2,
+      "src": "http://127.0.0.1:8769/assets/hm-1cf933d5b529471f.mp4",
+      "played": true,
+      "currentTime": 0.143216,
+      "readyState": 4,
+      "duration": 86.166667
+    }
+  ],
+  "httpLinks": [
+    {
+      "link": "index.html",
+      "status": 200,
+      "type": "text/html"
+    },
+    {
+      "link": "hoang-mon.html",
+      "status": 200,
+      "type": "text/html"
+    },
+    {
+      "link": "companyts.html",
+      "status": 404,
+      "type": "text/html;charset=utf-8"
+    },
+    {
+      "link": "performance.html",
+      "status": 404,
+      "type": "text/html;charset=utf-8"
+    },
+    {
+      "link": "automation.html",
+      "status": 404,
+      "type": "text/html;charset=utf-8"
+    },
+    {
+      "link": "campaign.html",
+      "status": 404,
+      "type": "text/html;charset=utf-8"
+    },
+    {
+      "link": "creative.html",
+      "status": 404,
+      "type": "text/html;charset=utf-8"
+    },
+    {
+      "link": "clever.html",
+      "status": 404,
+      "type": "text/html;charset=utf-8"
+    },
+    {
+      "link": "about.html",
+      "status": 404,
+      "type": "text/html;charset=utf-8"
+    },
+    {
+      "link": "assets/Dam_Phuong_Thao_Digital_Marketing_Executive.pdf",
+      "status": 200,
+      "type": "application/pdf"
+    }
+  ],
+  "interactions": [
+    {
+      "feature": "hoang-zoom",
+      "open": true
+    },
+    {
+      "feature": "hoang-zoom-escape",
+      "open": false
+    },
+    {
+      "feature": "hoang-inner-viewport",
+      "width": 1440,
+      "clientWidth": 1320,
+      "scrollWidth": 1320,
+      "images": [
+        {
+          "src": "assets/hm-0f21180ba11feeaf.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-f82c57c3a554038b.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-e2ccc0a5e2d2fdec.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-bd7b1d067422c522.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-d62bbbc72166881b.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-323f969bfa6fe4d2.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-0d211ae4ef41019d.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-033770df723b8db0.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-ad61be612d78aa8a.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-a852478a375067a0.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-c1e530d912d90736.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-8ab7b540c4cfa8ee.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-179cd61c1dc9a533.webp",
+          "loaded": true
+        }
+      ],
+      "videos": [
+        {
+          "src": "assets/hm-f247beae4851d6a5.mp4",
+          "controls": true,
+          "readyState": 4
+        },
+        {
+          "src": "assets/hm-063a0020f879541d.mp4",
+          "controls": true,
+          "readyState": 4
+        },
+        {
+          "src": "assets/hm-1cf933d5b529471f.mp4",
+          "controls": true,
+          "readyState": 4
+        }
+      ]
+    },
+    {
+      "feature": "hoang-inner-viewport",
+      "width": 1280,
+      "clientWidth": 1176,
+      "scrollWidth": 1176,
+      "images": [
+        {
+          "src": "assets/hm-0f21180ba11feeaf.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-f82c57c3a554038b.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-e2ccc0a5e2d2fdec.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-bd7b1d067422c522.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-d62bbbc72166881b.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-323f969bfa6fe4d2.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-0d211ae4ef41019d.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-033770df723b8db0.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-ad61be612d78aa8a.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-a852478a375067a0.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-c1e530d912d90736.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-8ab7b540c4cfa8ee.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-179cd61c1dc9a533.webp",
+          "loaded": true
+        }
+      ],
+      "videos": [
+        {
+          "src": "assets/hm-f247beae4851d6a5.mp4",
+          "controls": true,
+          "readyState": 4
+        },
+        {
+          "src": "assets/hm-063a0020f879541d.mp4",
+          "controls": true,
+          "readyState": 4
+        },
+        {
+          "src": "assets/hm-1cf933d5b529471f.mp4",
+          "controls": true,
+          "readyState": 4
+        }
+      ]
+    },
+    {
+      "feature": "hoang-inner-viewport",
+      "width": 768,
+      "clientWidth": 720,
+      "scrollWidth": 720,
+      "images": [
+        {
+          "src": "assets/hm-0f21180ba11feeaf.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-f82c57c3a554038b.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-e2ccc0a5e2d2fdec.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-bd7b1d067422c522.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-d62bbbc72166881b.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-323f969bfa6fe4d2.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-0d211ae4ef41019d.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-033770df723b8db0.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-ad61be612d78aa8a.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-a852478a375067a0.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-c1e530d912d90736.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-8ab7b540c4cfa8ee.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-179cd61c1dc9a533.webp",
+          "loaded": true
+        }
+      ],
+      "videos": [
+        {
+          "src": "assets/hm-f247beae4851d6a5.mp4",
+          "controls": true,
+          "readyState": 4
+        },
+        {
+          "src": "assets/hm-063a0020f879541d.mp4",
+          "controls": true,
+          "readyState": 4
+        },
+        {
+          "src": "assets/hm-1cf933d5b529471f.mp4",
+          "controls": true,
+          "readyState": 4
+        }
+      ]
+    },
+    {
+      "feature": "hoang-inner-viewport",
+      "width": 390,
+      "clientWidth": 358,
+      "scrollWidth": 433,
+      "images": [
+        {
+          "src": "assets/hm-0f21180ba11feeaf.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-f82c57c3a554038b.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-e2ccc0a5e2d2fdec.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-bd7b1d067422c522.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-d62bbbc72166881b.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-323f969bfa6fe4d2.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-0d211ae4ef41019d.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-033770df723b8db0.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-ad61be612d78aa8a.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-a852478a375067a0.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-c1e530d912d90736.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-8ab7b540c4cfa8ee.webp",
+          "loaded": true
+        },
+        {
+          "src": "assets/hm-179cd61c1dc9a533.webp",
+          "loaded": true
+        }
+      ],
+      "videos": [
+        {
+          "src": "assets/hm-f247beae4851d6a5.mp4",
+          "controls": true,
+          "readyState": 4
+        },
+        {
+          "src": "assets/hm-063a0020f879541d.mp4",
+          "controls": true,
+          "readyState": 4
+        },
+        {
+          "src": "assets/hm-1cf933d5b529471f.mp4",
+          "controls": true,
+          "readyState": 4
+        }
+      ]
+    },
+    {
+      "feature": "hash-history-refresh",
+      "forward": "http://127.0.0.1:8769/index.html#performance",
+      "back": "http://127.0.0.1:8769/index.html#companyts",
+      "again": "http://127.0.0.1:8769/index.html#performance",
+      "refresh": "http://127.0.0.1:8769/index.html#performance",
+      "title": "Facebook Ads / Performance Marketing | Đàm Phương Thảo"
+    }
+  ]
+}

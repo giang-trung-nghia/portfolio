@@ -1,0 +1,40 @@
+{
+  "width": 358,
+  "scrollWidth": 433,
+  "overflows": [
+    {
+      "tag": "DIV",
+      "cls": "tile",
+      "id": "",
+      "text": "Toplist\nSản phẩm thuộc toplist fandom yêu nước dịp 2/9",
+      "rect": {
+        "x": 238.8125,
+        "right": 432.921875,
+        "width": 194.109375
+      },
+      "css": {
+        "fontSize": "16px",
+        "overflowWrap": "normal",
+        "wordBreak": "normal",
+        "width": "194.109px"
+      }
+    },
+    {
+      "tag": "DIV",
+      "cls": "stat",
+      "id": "",
+      "text": "Toplist",
+      "rect": {
+        "x": 261.8125,
+        "right": 409.921875,
+        "width": 148.109375
+      },
+      "css": {
+        "fontSize": "48px",
+        "overflowWrap": "normal",
+        "wordBreak": "normal",
+        "width": "148.109px"
+      }
+    }
+  ]
+}
